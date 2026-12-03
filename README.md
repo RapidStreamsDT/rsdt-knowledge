@@ -10,6 +10,10 @@ Findings for the Rapid Streams Earth System Digital Twin, a river flood project 
 | [ohio-pilot.md](ohio-pilot.md) | Ohio River from Cannelton to Newburgh: April 2025 flood |
 | [omaha-council-bluffs.md](omaha-council-bluffs.md) | Missouri River at Omaha, NE and Council Bluffs, IA: 2011, 2019 and 2024 floods |
 
+## Story maps
+
+- [La Crosse, April 2023](https://rapidstreamsdt.github.io/rsdt-knowledge/stories/la-crosse/): a guided, zoomable story of the flood, from the snowmelt basin to the crest at La Crosse, with gauge charts. Source in [stories/](stories/).
+
 ## Maps
 
 The [maps](maps/) folder holds GeoJSON files. Open one on GitHub to see it as an interactive map; click a shape or marker for its details (name, IDs, flood peak, source and date checked).

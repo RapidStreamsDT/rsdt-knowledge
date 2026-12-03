@@ -12,5 +12,6 @@ Only add material that is already public or cleared for release: findings from p
 - **Sources:** every new fact names its source (dataset, API or URL) and the date it was checked.
 - **Layout:** pages are flat markdown files in the repository root, named in lowercase with hyphens, linked with relative links.
 - **Maps:** GeoJSON files go in `maps/`, named `<site>-<content>.geojson`, in WGS84 longitude and latitude. Keep each file small (under about 1 MB) and for display only. Every feature carries `name`, `description`, `source` and `date_checked`, plus GitHub styling properties (`stroke`, `fill`, `marker-color` and similar). Link each map from its site page.
+- **Story maps:** guided web pages in `stories/<site>/`, published with GitHub Pages. They share `stories/story.js` and `stories/story.css`, read GeoJSON from `maps/`, and use only public-domain basemaps (USGS The National Map). Small chart data files sit beside each page.
 - **Style:** American English, and no em-dashes.
 - **Pull requests:** propose changes as pull requests; do not push directly to `main`.

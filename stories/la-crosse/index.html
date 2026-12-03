@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>April 2023 flood at La Crosse, WI: a story map</title>
+<meta name="description" content="The April 2023 snowmelt flood on the Upper Mississippi at La Crosse, WI: where the water came from, how the flood wave moved, and the gauges that measured it.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="../story.css">
+</head>
+<body>
+<div id="map" role="region" aria-label="Map of the Upper Mississippi basin and gauges near La Crosse"></div>
+
+<main class="story">
+  <header class="hero">
+    <p class="kicker">Rapid Streams · Study site 1</p>
+    <h1>April 2023: a snowmelt flood on the Upper Mississippi at La Crosse, Wisconsin</h1>
+    <p>Where the water came from, how the flood wave moved down the river, and which gauges measured it.</p>
+    <p>Rapid Streams is an Earth System Digital Twin for river floods, funded by NASA's Earth Science Technology Office. La Crosse is its first study site.</p>
+    <p class="scroll-hint">Scroll to begin ↓</p>
+  </header>
+
+  <section class="step" data-view="basin">
+    <div class="card">
+      <div class="num">1 · The basin</div>
+      <h2>Where the water came from</h2>
+      <p>The Mississippi at La Crosse drains five large USGS watersheds (shaded): the Mississippi headwaters, the Minnesota, St. Croix and Chippewa rivers, and the Black River near La Crosse. More than 59,000 square miles drain past Winona, just upstream.</p>
+      <p>Rivers in <b style="color:#1d6fd6">blue</b> reach La Crosse. Rivers in gray, such as the Wisconsin, join the Mississippi below it.</p>
+    </div>
+  </section>
+
+  <section class="step" data-view="north">
+    <div class="card">
+      <div class="num">2 · The cause</div>
+      <h2>Deep snow, then a sudden thaw</h2>
+      <ul>
+        <li>The winter left a deep snowpack, about 4 to 8 inches of water equivalent, across the headwaters and northern tributaries.</li>
+        <li>March was colder than normal, so little of it melted early.</li>
+        <li>The first half of April then ran 4 to 9 °F above normal, and April was wet.</li>
+      </ul>
+      <p>The river reached flood stage around mid-April.</p>
+    </div>
+  </section>
+
+  <section class="step" data-view="reach" data-gauges="Mississippi River at Winona, MN|Lock and Dam 7 outflow">
+    <div class="card">
+      <div class="num">3 · The flood wave</div>
+      <h2>The crest moves down the river</h2>
+      <p>Crests passed from Lake City, Minnesota to Guttenberg, Iowa between April 24 and 28. At Winona the Mississippi peaked at 203,000 cubic feet per second on April 25. A day later, Lock and Dam 7, just above La Crosse, released 215,078 cfs.</p>
+      <div class="chart" data-chart="mainstem"></div>
+    </div>
+  </section>
+
+  <section class="step" data-view="city" data-gauges="Mississippi River at La Crosse, WI">
+    <div class="card">
+      <div class="num">4 · La Crosse</div>
+      <h2>Crest at La Crosse: 15.89 feet</h2>
+      <p>The river at La Crosse reached 15.89 ft at 1:45 a.m. CDT on April 26 and held there for about 12 hours. That is the third highest crest on record, after 17.89 ft in 1965 and 16.41 ft in 2001.</p>
+      <p>Parks, campsites, roads, boat houses, near-shore homes and docks flooded.</p>
+      <div class="chart" data-chart="stage"></div>
+    </div>
+  </section>
+
+  <section class="step" data-view="tribs" data-gauges="Black River near Galesville, WI|La Crosse River near La Crosse, WI|Lock and Dam 7 outflow">
+    <div class="card">
+      <div class="num">5 · Tributaries</div>
+      <h2>Two tributaries, two very different scales</h2>
+      <p>The <b>Black River</b> enters the Mississippi at La Crosse. It peaked at 34,300 cfs on April 22, four days before the Mississippi.</p>
+      <p>The <b>La Crosse River</b>, which flows through the city, peaked at about 1,150 cfs: under 1% of the Mississippi's flow. Its gauge measures the tributary, not the Mississippi.</p>
+      <div class="chart" data-chart="tribs"></div>
+    </div>
+  </section>
+
+  <section class="step" data-view="below" data-gauges="Lock and Dam 6 outflow, Trempealeau|Lock and Dam 7 outflow|Lock and Dam 8 outflow, Genoa|Mississippi River at La Crosse, WI|Root River near Houston, MN">
+    <div class="card">
+      <div class="num">6 · Measuring the river</div>
+      <h2>Where the Mississippi's flow is measured</h2>
+      <p>USGS stopped measuring the Mississippi's discharge at La Crosse in 1969. The NWS gauge there (LACW3) still reports water level.</p>
+      <p>Flow on this stretch comes from the U.S. Army Corps of Engineers, which reports outflow at each lock and dam every 15 minutes. Lock and Dam 6 agrees with the USGS Winona gauge within about 2%.</p>
+      <p>Below La Crosse, Lock and Dam 8 at Genoa (214,480 cfs on April 27) also carries the Black and La Crosse rivers. The Root River joins farther down.</p>
+    </div>
+  </section>
+
+  <section class="step" data-view="basin">
+    <div class="card">
+      <div class="num">7 · Modeling it</div>
+      <h2>What a model of this flood needs</h2>
+      <ul>
+        <li><b>The whole basin:</b> a land model has to cover every shaded watershed, since the water started as snow hundreds of miles upstream.</li>
+        <li><b>Snow:</b> this is a snowmelt flood, so the model needs good snow physics and must run through the winter of 2022 to 2023, starting by 2020 to 2021.</li>
+        <li><b>No satellite water levels yet:</b> the SWOT satellite began its science orbit on July 21, 2023, after this flood. Rapid Streams tests SWOT on its second site, the <a href="https://github.com/RapidStreamsDT/rsdt-knowledge/blob/main/ohio-pilot.md">Ohio River in April 2025</a>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Sources</h2>
+    <p>Flood facts: NWS La Crosse, <a href="https://www.weather.gov/arx/flood2023">weather.gov/arx/flood2023</a>, and NWS National Water Prediction Service flood categories. Stage and lock and dam outflow: U.S. Army Corps of Engineers, St. Paul District, CWMS Data API, read December 3, 2026. Daily flow and the gauge catalog: USGS Water Data API, read December 3, 2026. Basin: USGS Watershed Boundary Dataset, HUC4 0701 to 0705, simplified for display. Rivers: Natural Earth (public domain), simplified. Basemaps: USGS The National Map.</p>
+    <p>Chart values are daily: Army Corps 15-minute outflow averaged over each UTC day, USGS daily means, and the daily maximum stage at La Crosse. Peaks quoted in the text are instantaneous, so they can differ slightly from the charts.</p>
+    <p>More: <a href="https://github.com/RapidStreamsDT/rsdt-knowledge/blob/main/la-crosse.md">La Crosse site notes</a> · <a href="https://github.com/RapidStreamsDT/rsdt-knowledge/blob/main/maps/la-crosse-upstream-basin.geojson">basin GeoJSON</a> · <a href="https://github.com/RapidStreamsDT/rsdt-knowledge/blob/main/maps/la-crosse-gauges.geojson">gauges GeoJSON</a> · <a href="https://github.com/RapidStreamsDT/rsdt-knowledge">rsdt-knowledge on GitHub</a></p>
+  </footer>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="../story.js"></script>
+<script>
+RS.start({
+  basin: '../../maps/la-crosse-upstream-basin.geojson',
+  gauges: '../../maps/la-crosse-gauges.geojson',
+  rivers: 'rivers.json',
+  obs: 'obs.json',
+  places: [
+    { name: 'La Crosse', at: [43.8014, -91.2396] },
+    { name: 'Winona', at: [44.0499, -91.6393] },
+    { name: 'Minneapolis', at: [44.9778, -93.2650] },
+    { name: 'Eau Claire', at: [44.8113, -91.4985] },
+    { name: 'La Crescent', at: [43.8280, -91.3040] },
+  ],
+  labels: {
+    'Lock and Dam 7 outflow': 'Lock and Dam 7',
+    'Mississippi River at La Crosse, WI': 'La Crosse gauge (LACW3)',
+    'Mississippi River at Winona, MN': 'Winona',
+    'Lock and Dam 6 outflow, Trempealeau': 'Lock and Dam 6',
+    'Lock and Dam 8 outflow, Genoa': 'Lock and Dam 8',
+    'Black River near Galesville, WI': 'Black River',
+    'La Crosse River near La Crosse, WI': 'La Crosse River',
+    'Root River near Houston, MN': 'Root River',
+  },
+  views: {
+    north: [[44.4, -97.4], [47.8, -89.4]],
+    reach: [[43.70, -91.75], [44.12, -91.05]],
+    city: [[43.76, -91.33], [43.88, -91.18]],
+    tribs: [[43.78, -91.40], [44.10, -91.12]],
+    below: [[43.55, -91.72], [44.05, -91.12]],
+  },
+  charts: {
+    mainstem: {
+      title: 'Mississippi River flow', sub: 'Daily mean, cubic feet per second (cfs)', kind: 'flow',
+      series: [
+        { key: 'ld7', name: 'Lock and Dam 7 outflow', color: '#c2185b', peak: 'Apr 26' },
+        { key: 'win', name: 'Winona (USGS)', color: '#1d6fd6', peak: 'Apr 25', peakDx: 10, peakDy: 28 },
+      ],
+    },
+    stage: {
+      title: 'Water level at La Crosse', sub: 'Daily maximum stage, feet (Army Corps gauge)', kind: 'stage',
+      series: [{ key: 'stage', name: 'La Crosse stage', color: '#15242c', peak: '15.89 ft' }],
+      refs: [{ v: 12, label: 'Flood stage 12 ft' }, { v: 15.5, label: 'Major flood 15.5 ft' }],
+    },
+    tribs: {
+      title: 'Mainstem and tributaries', sub: 'Daily mean cfs, log scale (each gridline is 10 times the one below)', kind: 'flow', log: true,
+      series: [
+        { key: 'ld7', name: 'Mississippi (Lock and Dam 7)', color: '#c2185b' },
+        { key: 'blk', name: 'Black River', color: '#00897b', peak: 'Apr 22' },
+        { key: 'lcr', name: 'La Crosse River', color: '#f29900' },
+      ],
+    },
+  },
+});
+</script>
+</body>
+</html>

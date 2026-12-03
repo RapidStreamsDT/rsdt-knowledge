@@ -1,0 +1,64 @@
+/* Story maps for Rapid Streams: a fixed map with chapters that scroll beside it. */
+:root {
+  --bg: #fbfbf7;
+  --ink: #15242c;
+  --soft: #4f5f68;
+  --rule: #d5dfe3;
+  --card: #ffffff;
+  --accent: #c2185b;
+  --water: #1d6fd6;
+  --map-w: 60vw;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+#map { position: fixed; top: 0; left: 0; width: var(--map-w); height: 100vh; background: #dfe7ea; }
+.story { margin-left: var(--map-w); padding: 0 clamp(16px, 3vw, 40px); }
+
+.hero { min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding: 40px 0; }
+.hero .kicker { text-transform: uppercase; letter-spacing: .08em; font-size: 13px; font-weight: 700; color: var(--accent); margin: 0 0 10px; }
+.hero h1 { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -.02em; margin: 0 0 14px; }
+.hero p { color: var(--soft); margin: 0 0 12px; max-width: 46ch; }
+.hero .scroll-hint { margin-top: 24px; font-weight: 600; color: var(--ink); }
+
+.step { min-height: 88vh; display: flex; align-items: center; padding: 6vh 0; }
+.step .card { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--rule); border-radius: 8px; padding: 20px 22px; width: 100%; box-shadow: 0 2px 10px rgba(0,0,0,.04); transition: border-color .3s; }
+.step.active .card { border-left-color: var(--accent); }
+.step h2 { font-size: 24px; line-height: 1.2; margin: 0 0 10px; }
+.step p { margin: 0 0 10px; }
+.step ul { margin: 0 0 10px; padding-left: 20px; }
+.step .num { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 4px; }
+
+.chart { margin-top: 12px; }
+.chart .title { font-weight: 700; font-size: 15px; margin: 0; }
+.chart .sub { font-size: 13px; color: var(--soft); margin: 0 0 4px; }
+.chart svg { display: block; width: 100%; height: auto; font-family: inherit; touch-action: pan-y; }
+.chart .readout { font-size: 13px; color: var(--soft); min-height: 1.6em; }
+.chart .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin-top: 2px; }
+.chart .legend span::before { content: ""; display: inline-block; width: 14px; height: 3px; margin-right: 6px; vertical-align: middle; background: var(--c); }
+.ax { fill: var(--soft); font-size: 12px; }
+.grid { stroke: var(--rule); stroke-width: 1; }
+.ref { stroke: var(--soft); stroke-dasharray: 4 4; stroke-width: 1; }
+.reflab { fill: var(--soft); font-size: 12px; }
+.ann { fill: var(--ink); font-size: 12px; font-weight: 700; }
+.cursor { stroke: var(--ink); stroke-width: 1; opacity: .4; }
+
+footer { padding: 40px 0 60px; font-size: 14px; color: var(--soft); }
+footer h2 { font-size: 18px; color: var(--ink); }
+a { color: var(--water); }
+
+/* Map labels */
+.leaflet-tooltip.glabel { background: rgba(255,255,255,.92); border: 1px solid var(--rule); color: var(--ink); font-weight: 600; font-size: 13px; padding: 2px 6px; box-shadow: none; }
+.leaflet-tooltip.glabel::before { display: none; }
+.place { color: var(--ink); font-weight: 700; font-size: 13px; white-space: nowrap; text-shadow: 0 0 3px #fff, 0 0 6px #fff, 0 0 2px #fff; }
+.place::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); margin-right: 5px; vertical-align: 1px; box-shadow: 0 0 0 1.5px #fff; }
+
+/* Phones and narrow windows: map on top, story below */
+@media (max-width: 900px) {
+  :root { --map-w: 100vw; }
+  #map { position: sticky; top: 0; height: 48vh; width: 100%; z-index: 1; }
+  .story { margin-left: 0; position: relative; z-index: 2; }
+  .hero { min-height: auto; padding: 24px 0; }
+  .step { min-height: 70vh; align-items: flex-start; padding: 4vh 0; }
+}

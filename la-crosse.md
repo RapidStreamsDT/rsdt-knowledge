@@ -4,6 +4,7 @@
 
 ## Maps
 
+- **[Story map](https://rapidstreamsdt.github.io/rsdt-knowledge/stories/la-crosse/):** a guided tour of the flood with pre-zoomed views and gauge charts.
 - [Upstream basin](maps/la-crosse-upstream-basin.geojson): the five USGS HUC4 watersheds (0701 to 0705) that drain to the Mississippi at La Crosse. Approximate: built from whole watersheds and simplified for display. HUC4 0704 also includes the Root River, which joins just below La Crosse.
 - [Gauges](maps/la-crosse-gauges.geojson): 10 river gauges from Winona to below La Crosse. Click a marker for its USGS, NWS and Army Corps IDs and its 2023 peak.
 
