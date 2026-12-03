@@ -1,0 +1,212 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Omaha, NE",
+    "description": "Flow and water level target, 322,800 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "2011: 212,000 cfs daily, 36.29 ft (07-02); 2019: 188,000 cfs, 34.4 ft (03-17); 2024: 155,000 cfs, 32.77 ft (06-29)",
+    "usgs_id": "06610000",
+    "nws_id": "OMHN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.9232,
+     41.2591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Decatur, NE",
+    "description": "Upstream mainstem flow check, 316,200 mi2.",
+    "measures": "flow",
+    "flood_peak": "189,000 / 151,000 / 152,000 cfs daily (2011/2019/2024)",
+    "usgs_id": "06601200",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.2429,
+     42.0078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Blair, NE",
+    "description": "Upstream water level.",
+    "measures": "stage",
+    "flood_peak": "32.73 ft (2011), 31.12 ft (2019), 32.2 ft (2024)",
+    "usgs_id": "06609100",
+    "nws_id": "BLAN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.0964,
+     41.5506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boyer River at Logan, IA",
+    "description": "Iowa tributary joining above Omaha, 871 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "27,400 cfs daily 2019-03-14; record crest 25.33 ft 2019-03-13",
+    "usgs_id": "06609500",
+    "nws_id": "LGNI4",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.7823,
+     41.6417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Highway 92, Omaha",
+    "description": "Newer gauge; 2024 only.",
+    "measures": "stage",
+    "flood_peak": "32.9 ft, 2024-06-29",
+    "usgs_id": "06610490",
+    "nws_id": "MOMN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.9254,
+     41.211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Highway 370, Bellevue",
+    "description": "Newer gauge; 2024 only.",
+    "measures": "stage",
+    "flood_peak": "33.78 ft, 2024-06-29",
+    "usgs_id": "06610670",
+    "nws_id": "MTLN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.8825,
+     41.1374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Elkhorn River at Waterloo, NE",
+    "description": "Joins the Platte, below Omaha.",
+    "measures": "flow, stage",
+    "flood_peak": "Record crest 24.68 ft, 2019-03-16",
+    "usgs_id": "06800500",
+    "nws_id": "WTRN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.2839,
+     41.2933
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Platte River at Louisville, NE",
+    "description": "Joins the Missouri below Omaha; in 2019 it out-flowed the Missouri at Omaha.",
+    "measures": "flow, stage",
+    "flood_peak": "219,000 cfs daily 2019-03-16; record crest 13.82 ft",
+    "usgs_id": "06805500",
+    "nws_id": "LOUN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.1575,
+     41.015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Missouri River at Plattsmouth, NE",
+    "description": "Below the Platte confluence.",
+    "measures": "stage",
+    "flood_peak": "Record 40.62 ft, 2019-03-16",
+    "usgs_id": "06805600",
+    "nws_id": "PTMN1",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.8667,
+     41.0011
+    ]
+   }
+  }
+ ]
+}

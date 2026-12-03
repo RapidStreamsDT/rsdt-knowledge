@@ -1,0 +1,235 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lock and Dam 7 outflow",
+    "description": "Mississippi flow just above La Crosse and above the Black River mouth. Flow target for La Crosse.",
+    "measures": "flow",
+    "flood_peak": "215,078 cfs, 2023-04-26",
+    "usgs_id": "",
+    "nws_id": "",
+    "usace_cwms_id": "MVP LockDam_07 (LockDam_07.Flow-Out.Inst.~15Minutes.0.best)",
+    "source": "USACE CWMS Data API (cwms-data.usace.army.mil)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.3114,
+     43.8673
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mississippi River at La Crosse, WI",
+    "description": "Water level target for La Crosse. NWS lists it under the old USGS number; 2023 data is from the Army Corps.",
+    "measures": "stage",
+    "flood_peak": "15.89 ft, first reached 2023-04-26 06:45 UTC",
+    "usgs_id": "05383500 (USGS record ended 1969)",
+    "nws_id": "LACW3",
+    "usace_cwms_id": "MVP LaCrosse (LaCrosse.Stage.Inst.15Minutes.0.rev)",
+    "source": "USACE CWMS Data API (cwms-data.usace.army.mil); NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.2573,
+     43.8122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mississippi River at Winona, MN",
+    "description": "Upstream mainstem flow check, 59,200 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "203,000 cfs daily, 2023-04-25",
+    "usgs_id": "05378500",
+    "nws_id": "WNAM5",
+    "usace_cwms_id": "MVP Winona",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.6375,
+     44.0556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lock and Dam 6 outflow, Trempealeau",
+    "description": "Agrees with Winona within about 2%.",
+    "measures": "flow",
+    "flood_peak": "206,295 cfs, 2023-04-25",
+    "usgs_id": "",
+    "nws_id": "",
+    "usace_cwms_id": "MVP LockDam_06",
+    "source": "USACE CWMS Data API (cwms-data.usace.army.mil)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.4393,
+     44.0013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lock and Dam 8 outflow, Genoa",
+    "description": "Below La Crosse, after the Black, La Crosse and Root rivers join.",
+    "measures": "flow",
+    "flood_peak": "214,480 cfs, 2023-04-27",
+    "usgs_id": "",
+    "nws_id": "",
+    "usace_cwms_id": "MVP LockDam_08",
+    "source": "USACE CWMS Data API (cwms-data.usace.army.mil)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.2295,
+     43.5724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Black River near Galesville, WI",
+    "description": "Tributary inflow at La Crosse, 2,080 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "34,300 cfs daily, 2023-04-22",
+    "usgs_id": "05382000",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.287,
+     44.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "La Crosse River near La Crosse, WI",
+    "description": "Small tributary (471 mi2) entering the Mississippi at La Crosse.",
+    "measures": "flow, stage",
+    "flood_peak": "1,150 cfs daily, 2023-04-20 to 21",
+    "usgs_id": "05383075",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.2104,
+     43.8608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Root River near Houston, MN",
+    "description": "Joins below La Crosse, 1,250 mi2. 2023 peak not pulled.",
+    "measures": "flow, stage",
+    "flood_peak": "",
+    "usgs_id": "05385000",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.57,
+     43.769
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mississippi River at Lock and Dam 5A",
+    "description": "Water level only. 2023 peak not pulled.",
+    "measures": "stage",
+    "flood_peak": "",
+    "usgs_id": "05378490",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.668,
+     44.085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mississippi River at Brownsville, MN",
+    "description": "Water level only, since 2018. 2023 peak not pulled.",
+    "measures": "stage",
+    "flood_peak": "",
+    "usgs_id": "05386400",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.273,
+     43.687
+    ]
+   }
+  }
+ ]
+}

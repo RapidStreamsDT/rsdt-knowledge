@@ -1,0 +1,212 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Cannelton Dam",
+    "description": "Only Ohio River flow record inside the pilot reach, 97,000 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "784,000 cfs daily 2025-04-10; 51.05 ft 2025-04-10",
+    "usgs_id": "03303280",
+    "nws_id": "CNNI3",
+    "usace_cwms_id": "LRL Cannelton (mirrors USGS)",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.7055,
+     37.8995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Louisville, KY",
+    "description": "Upstream mainstem flow check, 91,170 mi2.",
+    "measures": "flow",
+    "flood_peak": "712,000 cfs daily, 2025-04-09",
+    "usgs_id": "03294500",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.7991,
+     38.2803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Tell City",
+    "description": "NWS only; no USGS or CWMS ID found. 2025 peak not pulled.",
+    "measures": "stage",
+    "flood_peak": "",
+    "usgs_id": "",
+    "nws_id": "TELI3",
+    "usace_cwms_id": "",
+    "source": "NWS National Water Prediction Service (api.water.noaa.gov/nwps)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.7753,
+     37.9536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Owensboro, KY",
+    "description": "Mid-reach water level.",
+    "measures": "stage",
+    "flood_peak": "47.72 ft, 2025-04-11",
+    "usgs_id": "03303502",
+    "nws_id": "OWBK2",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.1416,
+     37.7936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Newburgh Locks and Dam",
+    "description": "Water level target at the end of the reach; no flow record.",
+    "measures": "stage",
+    "flood_peak": "50.68 ft, first reached 2025-04-11 17:30 CDT",
+    "usgs_id": "03304300",
+    "nws_id": "NBGI3",
+    "usace_cwms_id": "LRL Newburgh",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.375,
+     37.9284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Green River at Lock 1, Spottsville, KY",
+    "description": "Joins below Newburgh, 9,181 mi2.",
+    "measures": "flow, stage",
+    "flood_peak": "101,000 cfs daily, 2025-04-15",
+    "usgs_id": "03321500",
+    "nws_id": "SPTK2",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.4097,
+     37.8584
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Evansville, IN",
+    "description": "Below the pilot reach.",
+    "measures": "stage",
+    "flood_peak": "47.74 ft, 2025-04-12",
+    "usgs_id": "03322000",
+    "nws_id": "EVVI3",
+    "usace_cwms_id": "LRL Evansville",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.5764,
+     37.9723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Henderson, KY",
+    "description": "Below the pilot reach.",
+    "measures": "stage",
+    "flood_peak": "43.08 ft, 2025-04-12 (gauge record)",
+    "usgs_id": "03322190",
+    "nws_id": "HENK2",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.5922,
+     37.8456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ohio River at Uniontown Dam, KY",
+    "description": "Nearest downstream mainstem flow site, 108,000 mi2; no April 2025 daily flow.",
+    "measures": "flow",
+    "flood_peak": "",
+    "usgs_id": "03322420",
+    "nws_id": "",
+    "usace_cwms_id": "",
+    "source": "USGS site catalog (Water Data API / Water Services)",
+    "date_checked": "2026-12-03",
+    "marker-color": "#d0342c",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.9983,
+     37.7972
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local agent settings
+.claude/settings.local.json
+
+# Source documents and data never belong here; cite them instead
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.nc
+*.zarr/
