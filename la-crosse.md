@@ -1,6 +1,6 @@
 # La Crosse, WI: April 2023 snowmelt flood
 
-*Sources: NWS La Crosse event page https://www.weather.gov/arx/flood2023; USGS Water Data API, NWS National Water Prediction Service API and USACE CWMS Data API (all checked 2026-12-03); USGS Watershed Boundary Dataset (checked 2026-12-03).*
+*Sources: NWS La Crosse event page https://www.weather.gov/arx/flood2023; USGS Water Data API, NWS National Water Prediction Service API and USACE CWMS Data API (all checked 2026-12-03); USGS Watershed Boundary Dataset (checked 2026-12-03); FEMA OpenFEMA NFIP Redacted Claims v3, https://www.fema.gov/api/open/v3/NfipClaims (checked 2026-12-10).*
 
 ## Maps
 
@@ -16,7 +16,7 @@
   - A wet April.
 - **Timing:** flood stage reached around mid-April; crests April 24 to 28 from Lake City, MN to Guttenberg, IA; recession through the first half of May.
 - **La Crosse (NWS LACW3):** crest 15.89 ft, first reached 2023-04-26 06:45 UTC and held for about 12 hours. Third highest on record (17.89 ft in 1965, 16.41 ft in 2001). Flood stage 12 ft, major 15.5 ft.
-- **Impacts:** low-land flooding of parks, campsites, roads, boat houses, near-shore homes and docks. No damage total is published.
+- **Impacts:** low-land flooding of parks, campsites, roads, boat houses, near-shore homes and docks. No damage total is published. Federal flood insurance records show 16 claims in La Crosse County, WI and Houston County, MN for losses dated April 1 to May 31, 2023, with about $137,000 in assessed damage and about $125,000 paid. That counts insured losses only.
 
 ## Observations
 
